@@ -1,0 +1,47 @@
+{
+  "title": "Pick a look for richardhann.com",
+  "question": "Three looks built around your own photographs, taking a cue from the ice header of your current site. Pick one, add a change in words, or ask for three more.",
+  "options": [
+    {
+      "id": "ice",
+      "kind": "assigned",
+      "label": "Glacier ice",
+      "thesis": "Your current ice photo stays as the header band, with your name and a short statement set on a solid teal block.",
+      "palette": ["#0B5568", "#F7FAFA", "#0A2230", "#9CC9D3"],
+      "materials": ["glacier ice photograph", "solid teal block", "ruled post list"],
+      "viewport": "White bar with name and navigation; the ice photograph as a band below it; a teal block with the statement overlapping the photo; newest post, topics and the list of posts underneath.",
+      "risk": "Closest to the current site, so the change is the smallest of the three.",
+      "html": ".impeccable/mocks/decision/r4-ice.html",
+      "comp": ".impeccable/mocks/decision/r4-ice.webp"
+    },
+    {
+      "id": "photo",
+      "kind": "grounded",
+      "label": "Big photograph",
+      "thesis": "One of your landscape photographs fills the top of the home page, with your name and statement on it.",
+      "palette": ["#0E1A22", "#F6F8F9", "#FFFFFF", "#4A5E6B"],
+      "materials": ["full-width photograph", "white type on the image", "paper below"],
+      "viewport": "A full-width glacier photograph with navigation and statement in white on it; the newest post and topics on paper below.",
+      "risk": "The photograph leads and the science comes second on the first screen.",
+      "html": ".impeccable/mocks/decision/r4-photo.html",
+      "comp": ".impeccable/mocks/decision/r4-photo.webp"
+    },
+    {
+      "id": "strip",
+      "kind": "pick",
+      "kicker": "IMPECCABLE’S PICK",
+      "label": "Photo strip",
+      "thesis": "Text first on a white page, then a row of five of your photographs across the full width.",
+      "palette": ["#FBFCFC", "#0F1D26", "#0B5568", "#4A6270"],
+      "materials": ["white page", "edge-to-edge row of photographs", "ruled post list"],
+      "viewport": "Name, statement and the newest post at the top; a full-width strip of five photographs linking to the gallery; the list of posts below.",
+      "risk": "Calm and familiar; the photographs are smaller than in the other two.",
+      "html": ".impeccable/mocks/decision/r4-strip.html",
+      "comp": ".impeccable/mocks/decision/r4-strip.webp"
+    }
+  ],
+  "reroll": {"registers": ["safer", "bolder"]},
+  "buildPath": {"value": "code", "toggle": false},
+  "canon": true,
+  "steer": true
+}

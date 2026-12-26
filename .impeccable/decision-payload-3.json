@@ -1,0 +1,70 @@
+{
+  "title": "Pick a look for richardhann.com",
+  "question": "All five looks drawn so far, with your real home page content. Pick one, add a change in words, or ask for three more.",
+  "options": [
+    {
+      "id": "weather",
+      "kind": "assigned",
+      "label": "Weather chart",
+      "thesis": "Like a printed weather map: deep blue, fine curved lines, and the chart symbol for icing as your mark.",
+      "palette": ["#163E84", "#F6F8FB", "#0C1A2B", "#C4281F"],
+      "materials": ["chart blue band", "isobar lines", "cold-front rule"],
+      "viewport": "Blue band with name, statement and isobars; newest post, topics and search below; a cold-front line opens the list of posts.",
+      "risk": "A large blue band puts your photographs second on the home page.",
+      "html": ".impeccable/mocks/decision/r3-weather.html",
+      "comp": ".impeccable/mocks/decision/r3-weather.webp"
+    },
+    {
+      "id": "map",
+      "kind": "pick",
+      "kicker": "IMPECCABLE’S PICK",
+      "label": "Svalbard map",
+      "thesis": "Like the survey maps of Svalbard: glacier blue, contour lines, and topics in a map legend.",
+      "palette": ["#E9F1F4", "#1F5F8B", "#9A6B3F", "#1D2A33"],
+      "materials": ["glacier-blue paper", "contour lines", "legend box"],
+      "viewport": "A map frame with contour lines behind your name; topics as a legend; newest post and list on the right.",
+      "risk": "Pale ice blue is the look most Arctic sites reach for.",
+      "html": ".impeccable/mocks/decision/r3-map.html",
+      "comp": ".impeccable/mocks/decision/r3-map.webp"
+    },
+    {
+      "id": "plate",
+      "kind": "grounded",
+      "label": "Plate book",
+      "thesis": "Like a polar expedition book: every post opens on a numbered photograph of yours.",
+      "palette": ["#F3F6F7", "#101C26", "#C8451B", "#5B6B76"],
+      "materials": ["cold white paper", "numbered plates", "one vertical rule"],
+      "viewport": "Name and statement left of one vertical rule; the newest post as a numbered plate on the right; the list of posts below.",
+      "risk": "Many post images are small, so plates cannot be shown very large.",
+      "html": ".impeccable/mocks/decision/r3-plate.html",
+      "comp": ".impeccable/mocks/decision/r3-plate.webp"
+    },
+    {
+      "id": "report",
+      "kind": "grounded",
+      "label": "Technical report",
+      "thesis": "Like the classic aeronautics research reports: numbered, plain and precise.",
+      "palette": ["#ECEDEA", "#14161A", "#1F3F8F"],
+      "materials": ["report stock", "numbered notes", "figure plates"],
+      "viewport": "Contents rail on the left; the newest post set as a numbered technical note with summary and Figure 1.",
+      "risk": "Can read dry if the photographs get too little room.",
+      "html": ".impeccable/mocks/decision/r3-report.html",
+      "comp": ".impeccable/mocks/decision/r3-report.webp"
+    }
+  ],
+  "reroll": {"registers": ["safer", "bolder"]},
+  "buildPath": {"value": "code", "toggle": false},
+  "canon": true,
+  "canonCard": {
+    "kind": "canon",
+    "label": "The usual",
+    "thesis": "The clean academic blog most researchers have: portrait, short bio and a grid of post cards.",
+    "palette": ["#FFFFFF", "#111827", "#2563EB"],
+    "materials": ["white page", "post cards", "portrait"],
+    "viewport": "Navigation bar, a portrait with name and bio, then three post cards.",
+    "risk": "Looks like many other researchers' sites.",
+    "html": ".impeccable/mocks/decision/r3-canon.html",
+    "comp": ".impeccable/mocks/decision/r3-canon.webp"
+  },
+  "steer": true
+}

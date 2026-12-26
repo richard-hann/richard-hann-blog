@@ -1,0 +1,47 @@
+{
+  "title": "Pick a look for richardhann.com",
+  "question": "Three bolder looks where your photographs carry the page. Pick one, add a change in words, or ask for three more.",
+  "options": [
+    {
+      "id": "full",
+      "kind": "assigned",
+      "label": "Full frame",
+      "thesis": "One photograph fills the whole first screen, with a very large statement on it.",
+      "palette": ["#0B1118", "#FFFFFF", "#E8EEF2"],
+      "materials": ["full-screen photograph", "very large white type", "one thin line"],
+      "viewport": "The photograph edge to edge; navigation on top of it; statement in very large type; the newest post as one line at the bottom.",
+      "risk": "The list of posts starts only after scrolling.",
+      "html": ".impeccable/mocks/decision/r5-full.html",
+      "comp": ".impeccable/mocks/decision/r5-full.webp"
+    },
+    {
+      "id": "wall",
+      "kind": "pick",
+      "kicker": "IMPECCABLE’S PICK",
+      "label": "Photo wall",
+      "thesis": "The home page is a wall of your photographs, and every tile is a post.",
+      "palette": ["#0D1820", "#F4F6F7", "#FFFFFF"],
+      "materials": ["edge-to-edge photo tiles", "one dark text tile", "titles on the photos"],
+      "viewport": "A dark tile with name and statement beside six photo tiles, each with a post title on it; no gaps between tiles.",
+      "risk": "Posts without a good photograph look weaker than the others.",
+      "html": ".impeccable/mocks/decision/r5-wall.html",
+      "comp": ".impeccable/mocks/decision/r5-wall.webp"
+    },
+    {
+      "id": "night",
+      "kind": "grounded",
+      "label": "Polar night",
+      "thesis": "A black page, like a photographer's portfolio, where the lit ice edge glows out of the dark.",
+      "palette": ["#000000", "#F2F5F7", "#7FD3E6"],
+      "materials": ["black ground", "photograph fading into black", "ice-blue accent"],
+      "viewport": "Large statement left, the ice photograph fading into black on the right; three newest posts with photographs below.",
+      "risk": "Long posts are harder to read on black, so post pages would need a lighter variant.",
+      "html": ".impeccable/mocks/decision/r5-night.html",
+      "comp": ".impeccable/mocks/decision/r5-night.webp"
+    }
+  ],
+  "reroll": {"registers": ["safer", "bolder"]},
+  "buildPath": {"value": "code", "toggle": false},
+  "canon": true,
+  "steer": true
+}

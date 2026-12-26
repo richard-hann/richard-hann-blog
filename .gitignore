@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.astro/
+
+# Raw media downloaded from the old WordPress blog. The images the site
+# uses are copied to src/assets/uploads by scripts/import-wordpress.mjs.
+_export/media/
+
+.impeccable/config.local.json

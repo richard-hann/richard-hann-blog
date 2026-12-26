@@ -1,0 +1,80 @@
+[
+    {
+        "id":  33,
+        "count":  0,
+        "name":  "Air sampling",
+        "slug":  "air-sampling"
+    },
+    {
+        "id":  8,
+        "count":  0,
+        "name":  "Arctic",
+        "slug":  "arctic"
+    },
+    {
+        "id":  31,
+        "count":  0,
+        "name":  "Atmospheric Pollution",
+        "slug":  "atmospheric-pollution"
+    },
+    {
+        "id":  10,
+        "count":  0,
+        "name":  "Crevasses",
+        "slug":  "crevasses"
+    },
+    {
+        "id":  12,
+        "count":  0,
+        "name":  "Drones",
+        "slug":  "drones"
+    },
+    {
+        "id":  22,
+        "count":  0,
+        "name":  "Experiments",
+        "slug":  "experiments"
+    },
+    {
+        "id":  9,
+        "count":  0,
+        "name":  "Glaciers",
+        "slug":  "glaciers"
+    },
+    {
+        "id":  32,
+        "count":  0,
+        "name":  "Hi-Vol",
+        "slug":  "hi-vol"
+    },
+    {
+        "id":  20,
+        "count":  0,
+        "name":  "Icing",
+        "slug":  "icing"
+    },
+    {
+        "id":  11,
+        "count":  0,
+        "name":  "Science",
+        "slug":  "science"
+    },
+    {
+        "id":  15,
+        "count":  0,
+        "name":  "Svalbard",
+        "slug":  "svalbard"
+    },
+    {
+        "id":  7,
+        "count":  0,
+        "name":  "UAVs",
+        "slug":  "uavs"
+    },
+    {
+        "id":  21,
+        "count":  0,
+        "name":  "Wind tunnel",
+        "slug":  "wind-tunnel"
+    }
+]

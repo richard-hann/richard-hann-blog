@@ -1,0 +1,47 @@
+{
+  "title": "Pick a look for richardhann.com",
+  "question": "Three looks based on Full frame, with the blog in front, strong photographs, and you in the picture. Pick one, add a change in words, or ask for three more.",
+  "options": [
+    {
+      "id": "frame",
+      "kind": "assigned",
+      "label": "Full frame with posts",
+      "thesis": "Full frame as you liked it, with you in the photograph and the five latest posts on it.",
+      "palette": ["#0A1220", "#FFFFFF", "#FFD166"],
+      "materials": ["full-screen photograph of you in the field", "dark panel with the latest posts", "large white type"],
+      "viewport": "The night photograph of you with the headlamp fills the screen; statement bottom left; a dark panel on the right lists the five latest posts.",
+      "risk": "Needs one or two photographs that work at full screen; this one is 1500 pixels wide.",
+      "html": ".impeccable/mocks/decision/r6-frame.html",
+      "comp": ".impeccable/mocks/decision/r6-frame.webp"
+    },
+    {
+      "id": "field",
+      "kind": "pick",
+      "kicker": "IMPECCABLE’S PICK",
+      "label": "In the field",
+      "thesis": "You flying a drone at the glacier fill the left side; the blog fills the right.",
+      "palette": ["#F5F7F8", "#0C1A26", "#0B5568"],
+      "materials": ["full-height photograph of you", "paper column for the blog", "ruled post list"],
+      "viewport": "Left: the photograph of you with the drone, with name and statement on it. Right: the newest post large, then the list of earlier posts.",
+      "risk": "The photograph is 714 pixels wide, so a sharper original would be better.",
+      "html": ".impeccable/mocks/decision/r6-field.html",
+      "comp": ".impeccable/mocks/decision/r6-field.webp"
+    },
+    {
+      "id": "post",
+      "kind": "grounded",
+      "label": "Post in full frame",
+      "thesis": "A post is the full-frame picture and headline; you appear as a portrait card beside it.",
+      "palette": ["#F5F7F8", "#0C1A26", "#0B5568", "#FFFFFF"],
+      "materials": ["full-width post photograph", "portrait card", "ruled post list"],
+      "viewport": "A featured post with its photograph across the full width and its title in large type; a white card with your portrait and two lines about you; the latest posts below.",
+      "risk": "You choose which post is featured, because not every new post has a strong photograph.",
+      "html": ".impeccable/mocks/decision/r6-post.html",
+      "comp": ".impeccable/mocks/decision/r6-post.webp"
+    }
+  ],
+  "reroll": {"registers": ["safer", "bolder"]},
+  "buildPath": {"value": "code", "toggle": false},
+  "canon": true,
+  "steer": true
+}

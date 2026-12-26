@@ -1,0 +1,48 @@
+---
+import { type Post, postUrl, topicUrl, formatDayMonth, isoDate } from '../lib/posts';
+
+interface Props {
+  posts: Post[];
+  /** Slug-free id of the newest post, which gets the yellow tag. */
+  newestId?: string;
+}
+
+const { posts, newestId } = Astro.props;
+
+const years = new Map<number, Post[]>();
+for (const post of posts) {
+  const year = post.data.date.getUTCFullYear();
+  years.set(year, [...(years.get(year) ?? []), post]);
+}
+---
+
+<div class="years">
+  {
+    [...years].map(([year, items]) => (
+      <section class="year" aria-label={`Posts from ${year}`}>
+        <h3>{year}</h3>
+        <ol>
+          {items.map((post) => (
+            <li class="row">
+              <time datetime={isoDate(post.data.date)}>{formatDayMonth(post.data.date)}</time>
+              <span>
+                {post.id === newestId && <span class="new-tag">NEW</span>}
+                <a class="row-title" href={postUrl(post)}>
+                  {post.data.title}
+                </a>
+              </span>
+              <span class="row-topics">
+                {post.data.topics.map((topic, i) => (
+                  <>
+                    {i > 0 && ', '}
+                    <a href={topicUrl(topic)}>{topic}</a>
+                  </>
+                ))}
+              </span>
+            </li>
+          ))}
+        </ol>
+      </section>
+    ))
+  }
+</div>

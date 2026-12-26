@@ -1,0 +1,391 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-26T00:00:00Z",
+  "title": "Design System: Richard Hann",
+  "extensions": {
+    "colorMeta": {
+      "night-900": {
+        "role": "primary",
+        "displayName": "Night Navy",
+        "canonical": "#070e1a",
+        "tonalRamp": [
+          "#070e1a",
+          "#0f2038",
+          "#173a6b",
+          "#23508f",
+          "#5f7fae",
+          "#9fb0c6",
+          "#c9d3de",
+          "#e4e9ef"
+        ]
+      },
+      "night-700": {
+        "role": "primary",
+        "displayName": "Link Blue",
+        "canonical": "#173a6b",
+        "tonalRamp": [
+          "#0a1a33",
+          "#10294d",
+          "#173a6b",
+          "#23508f",
+          "#4c74ad",
+          "#86a2cb",
+          "#bccbe2",
+          "#e6ecf5"
+        ]
+      },
+      "lamp": {
+        "role": "secondary",
+        "displayName": "Headlamp Yellow",
+        "canonical": "#ffd166",
+        "tonalRamp": [
+          "#2e2305",
+          "#5c4610",
+          "#8f6e1c",
+          "#c2972e",
+          "#e8b947",
+          "#ffd166",
+          "#ffe3a1",
+          "#fff4d9"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Cool Paper",
+        "canonical": "#f5f7f8",
+        "tonalRamp": [
+          "#1d2226",
+          "#3b444b",
+          "#5f6b74",
+          "#8a959d",
+          "#b3bcc2",
+          "#d6dce0",
+          "#e9edef",
+          "#f5f7f8"
+        ]
+      },
+      "white": {
+        "role": "neutral",
+        "displayName": "White",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#222222",
+          "#444444",
+          "#6b6b6b",
+          "#939393",
+          "#bababa",
+          "#dcdcdc",
+          "#f0f0f0",
+          "#ffffff"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#0c1a2b",
+        "tonalRamp": [
+          "#0c1a2b",
+          "#24364b",
+          "#4a5b70",
+          "#6f7f93",
+          "#9fb0c6",
+          "#c9d3de",
+          "#e4e9ef",
+          "#f5f7f8"
+        ]
+      },
+      "ink-soft": {
+        "role": "neutral",
+        "displayName": "Soft Ink",
+        "canonical": "#24364b",
+        "tonalRamp": [
+          "#0c1a2b",
+          "#182a3d",
+          "#24364b",
+          "#4a5b70",
+          "#7888a0",
+          "#a9b5c6",
+          "#d0d8e2",
+          "#eef1f5"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted",
+        "canonical": "#4a5b70",
+        "tonalRamp": [
+          "#141c26",
+          "#24364b",
+          "#374859",
+          "#4a5b70",
+          "#7888a0",
+          "#a9b5c6",
+          "#d0d8e2",
+          "#eef1f5"
+        ]
+      },
+      "night-300": {
+        "role": "neutral",
+        "displayName": "Rule Grey, strong",
+        "canonical": "#9fb0c6",
+        "tonalRamp": [
+          "#1a2330",
+          "#33445a",
+          "#506581",
+          "#7489a5",
+          "#9fb0c6",
+          "#c9d3de",
+          "#e4e9ef",
+          "#f3f5f8"
+        ]
+      },
+      "night-200": {
+        "role": "neutral",
+        "displayName": "Rule Grey, light",
+        "canonical": "#c9d3de",
+        "tonalRamp": [
+          "#1c232b",
+          "#39465a",
+          "#5a6b80",
+          "#8394a8",
+          "#a9b7c7",
+          "#c9d3de",
+          "#e4e9ef",
+          "#f4f6f8"
+        ]
+      },
+      "night-100": {
+        "role": "neutral",
+        "displayName": "Placeholder Grey",
+        "canonical": "#e4e9ef",
+        "tonalRamp": [
+          "#1e242b",
+          "#3d4853",
+          "#606e7c",
+          "#8a97a5",
+          "#b2bdc9",
+          "#cfd7e0",
+          "#e4e9ef",
+          "#f5f7f9"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The front-page statement only."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Page titles and post titles."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Post titles in lists, film titles, older and newer post links."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "The serif paragraph under a page title."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Post text, at most 42rem wide."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Menu, dates, topic names, counts and small links."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "scroll-smooth",
+        "value": "scroll-behavior: smooth",
+        "purpose": "Jump to All posts. Off under prefers-reduced-motion. No other motion exists."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "stack-rows",
+        "value": "44rem"
+      },
+      {
+        "name": "single-column-hero",
+        "value": "60rem"
+      }
+    ],
+    "gradients": [
+      {
+        "name": "hero-scrim",
+        "value": "linear-gradient(180deg, rgb(5 10 20 / 0.66) 0, rgb(5 10 20 / 0.12) 22%, rgb(5 10 20 / 0.12) 42%, rgb(5 10 20 / 0.88) 100%)",
+        "purpose": "Darkens the top and bottom of the front-page photograph so white text stays readable."
+      },
+      {
+        "name": "hero-scrim-narrow",
+        "value": "linear-gradient(180deg, rgb(5 10 20 / 0.7) 0, rgb(5 10 20 / 0.1) 38%, rgb(7 14 26 / 0.2) 70%, #070e1a 100%)",
+        "purpose": "Below 60rem: fades the photograph into the navy band."
+      }
+    ],
+    "focus": [
+      {
+        "name": "focus-paper",
+        "value": "2px solid #173a6b, offset 3px",
+        "purpose": "Keyboard focus on paper."
+      },
+      {
+        "name": "focus-navy",
+        "value": "2px solid #ffffff, offset 3px",
+        "purpose": "Keyboard focus in the band and footer."
+      }
+    ],
+    "rasters": [
+      {
+        "path": "src/assets/site/hero.jpg",
+        "size": "1500x638",
+        "source": "Richard Hann's own photograph, copied from his blog export (_export/media/sites/68/2019/12/test1.jpg, 1500x687), bottom 7% cropped to remove a half-visible watermark.",
+        "status": "Higher-resolution original requested from the owner."
+      },
+      {
+        "path": "src/assets/uploads",
+        "source": "Post images from the WordPress export of Richard Hann's blog."
+      },
+      {
+        "path": "src/assets/photography",
+        "source": "Gallery photographs from the WordPress export of Richard Hann's blog."
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Navigation band",
+      "kind": "nav",
+      "refersTo": "band",
+      "description": "Navy bar with the name and the menu, on every page.",
+      "html": "<div class=\"ds-band\"><a class=\"ds-name\" href=\"#\">Richard Hann</a><ul class=\"ds-nav\"><li><a href=\"#\" aria-current=\"page\">Posts</a></li><li><a href=\"#\">Topics</a></li><li><a href=\"#\">About</a></li><li class=\"ds-gap\"><a href=\"#\">CV and publications <svg width=\"10\" height=\"10\" viewBox=\"0 0 10 10\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" aria-hidden=\"true\"><path d=\"M2 8l6-6M3.5 2H8v4.5\"></path></svg></a></li></ul></div>",
+      "css": ".ds-band { display: flex; align-items: center; flex-wrap: wrap; gap: 0.5rem 2rem; padding: 1.25rem 2rem; background: #070e1a; color: #ffffff; font-family: 'Archivo Variable', Archivo, 'Segoe UI', system-ui, sans-serif; } .ds-name { margin-right: auto; color: #ffffff; font-size: 1.25rem; font-weight: 700; letter-spacing: -0.01em; text-decoration: none; } .ds-nav { display: flex; flex-wrap: wrap; align-items: center; gap: 0.25rem 2rem; margin: 0; padding: 0; list-style: none; font-size: 0.9375rem; font-weight: 500; } .ds-nav a { display: inline-flex; align-items: center; gap: 0.35rem; color: #ffffff; text-decoration: none; padding-block: 0.45rem; border-bottom: 2px solid transparent; } .ds-nav a:hover { border-bottom-color: rgb(255 255 255 / 0.55); } .ds-nav a[aria-current='page'] { border-bottom-color: #ffffff; } .ds-nav a:focus-visible, .ds-name:focus-visible { outline: 2px solid #ffffff; outline-offset: 3px; } .ds-gap { margin-left: 1rem; }"
+    },
+    {
+      "name": "Latest-posts panel",
+      "kind": "custom",
+      "refersTo": "latest-panel",
+      "description": "Dark translucent panel on the front-page photograph listing the five latest posts.",
+      "html": "<section class=\"ds-latest\"><h2>Latest posts</h2><ol><li><p>9 Dec 2026 <span class=\"ds-new\">New</span></p><a href=\"#\">How much heat does it take to shed ice from a drone wing?</a></li><li><p>2 Oct 2026</p><a href=\"#\">Ice Patterns: Algorithmic Glaciers</a></li></ol><a class=\"ds-all\" href=\"#\">All 58 posts</a></section>",
+      "css": ".ds-latest { max-width: 26rem; background: rgb(7 14 26 / 0.86); color: #ffffff; padding: 1.75rem 2rem 1.5rem; font-family: 'Archivo Variable', Archivo, 'Segoe UI', system-ui, sans-serif; } .ds-latest h2 { margin: 0 0 0.9rem; font-size: 1.375rem; font-weight: 700; letter-spacing: -0.01em; line-height: 1.1; } .ds-latest ol { margin: 0; padding: 0; list-style: none; } .ds-latest li { border-top: 1px solid rgb(255 255 255 / 0.28); padding: 0.85rem 0 0.95rem; } .ds-latest p { margin: 0 0 0.25rem; font-size: 0.8125rem; color: #c9d6e2; font-variant-numeric: tabular-nums; } .ds-new { margin-left: 0.6rem; color: #ffd166; font-weight: 700; } .ds-latest li a { display: block; color: #ffffff; font-size: 1.1875rem; font-weight: 600; line-height: 1.2; letter-spacing: -0.015em; text-decoration: none; } .ds-latest li a:hover { text-decoration: underline; text-decoration-thickness: 2px; } .ds-latest a:focus-visible { outline: 2px solid #ffffff; outline-offset: 3px; } .ds-all { display: block; border-top: 1px solid rgb(255 255 255 / 0.28); padding-top: 0.9rem; color: #ffffff; font-size: 0.9375rem; font-weight: 600; }"
+    },
+    {
+      "name": "Post list",
+      "kind": "custom",
+      "refersTo": "post-row",
+      "description": "Posts grouped by year, with date, title and topics in each row.",
+      "html": "<section class=\"ds-year\"><h3>2026</h3><ol><li class=\"ds-row\"><time>9 December</time><span><span class=\"ds-new-tag\">NEW</span><a class=\"ds-row-title\" href=\"#\">How much heat does it take to shed ice from a drone wing?</a></span><span class=\"ds-row-topics\"><a href=\"#\">Icing</a>, <a href=\"#\">UAVs</a></span></li><li class=\"ds-row\"><time>2 October</time><span><a class=\"ds-row-title\" href=\"#\">Ice Patterns: Algorithmic Glaciers</a></span><span class=\"ds-row-topics\"><a href=\"#\">Photography</a>, <a href=\"#\">Svalbard</a></span></li></ol></section>",
+      "css": ".ds-year { display: grid; grid-template-columns: 5.5rem 1fr; font-family: 'Archivo Variable', Archivo, 'Segoe UI', system-ui, sans-serif; background: #f5f7f8; } .ds-year > h3 { margin: 0; font-size: 1.125rem; font-weight: 700; line-height: 1.1; color: #173a6b; padding-top: 0.95rem; font-variant-numeric: tabular-nums; } .ds-year > ol { margin: 0; padding: 0; list-style: none; border-top: 1px solid #9fb0c6; } .ds-row { display: grid; grid-template-columns: 8.5rem 1fr auto; gap: 0 1.5rem; align-items: baseline; padding: 0.8rem 0; border-top: 1px solid #c9d3de; } .ds-row:first-child { border-top: 0; } .ds-row time, .ds-row-topics { font-size: 0.9375rem; color: #4a5b70; font-variant-numeric: tabular-nums; } .ds-row-topics { text-align: right; } .ds-row-topics a { color: inherit; text-decoration: none; } .ds-row-topics a:hover { color: #070e1a; text-decoration: underline; } .ds-row-title { font-size: 1.1875rem; font-weight: 600; letter-spacing: -0.01em; line-height: 1.25; color: #0c1a2b; text-decoration: none; } .ds-row-title:hover { color: #173a6b; text-decoration: underline; } .ds-row a:focus-visible { outline: 2px solid #173a6b; outline-offset: 3px; } .ds-new-tag { display: inline-block; background: #ffd166; color: #070e1a; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.08em; padding: 0.2rem 0.5rem; margin-right: 0.6rem; vertical-align: 0.1em; }"
+    },
+    {
+      "name": "New tag",
+      "kind": "chip",
+      "refersTo": "new-tag",
+      "description": "Yellow tag on the newest post in the post list. The only use of yellow on paper.",
+      "html": "<span class=\"ds-tag\">NEW</span>",
+      "css": ".ds-tag { display: inline-block; background: #ffd166; color: #070e1a; font-family: 'Archivo Variable', Archivo, 'Segoe UI', system-ui, sans-serif; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.08em; padding: 0.2rem 0.5rem; }"
+    },
+    {
+      "name": "Search field",
+      "kind": "input",
+      "refersTo": "search-field",
+      "description": "Label, white field with an ink border, and a navy button joined to it.",
+      "html": "<form class=\"ds-search\"><label for=\"ds-q\">Search 58 posts</label><div class=\"ds-field\"><input id=\"ds-q\" type=\"search\" /><button type=\"button\">Search</button></div></form>",
+      "css": ".ds-search { max-width: 26rem; font-family: 'Archivo Variable', Archivo, 'Segoe UI', system-ui, sans-serif; } .ds-search label { display: block; font-size: 1.125rem; font-weight: 600; line-height: 1.2; letter-spacing: -0.01em; color: #0c1a2b; margin-bottom: 0.7rem; } .ds-field { display: flex; border: 1px solid #0c1a2b; background: #ffffff; } .ds-field input { flex: 1; min-width: 0; border: 0; background: none; padding: 0.7rem 0.9rem; font: inherit; font-size: 1rem; color: #0c1a2b; } .ds-field button { border: 0; background: #070e1a; color: #ffffff; font: inherit; font-size: 0.9375rem; font-weight: 600; padding: 0 1.1rem; cursor: pointer; } .ds-field button:hover { background: #173a6b; } .ds-field button:active { background: #173a6b; } .ds-field input:focus-visible, .ds-field button:focus-visible { outline: 2px solid #173a6b; outline-offset: 3px; }"
+    },
+    {
+      "name": "Topic list",
+      "kind": "custom",
+      "description": "Topic names with post counts, separated by light rules.",
+      "html": "<ul class=\"ds-topics\"><li><a href=\"#\"><span>UAVs</span><span class=\"ds-count\">34</span></a></li><li><a href=\"#\"><span>Svalbard</span><span class=\"ds-count\">27</span></a></li><li><a href=\"#\"><span>Icing</span><span class=\"ds-count\">21</span></a></li></ul>",
+      "css": ".ds-topics { display: grid; grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr)); gap: 0 2rem; margin: 0; padding: 0; list-style: none; font-family: 'Archivo Variable', Archivo, 'Segoe UI', system-ui, sans-serif; } .ds-topics a { display: flex; justify-content: space-between; align-items: baseline; border-top: 1px solid #c9d3de; padding: 0.6rem 0; color: #0c1a2b; font-size: 1.0625rem; font-weight: 500; text-decoration: none; } .ds-topics a:hover { color: #173a6b; } .ds-topics a:hover span:first-child { text-decoration: underline; } .ds-topics a:focus-visible { outline: 2px solid #173a6b; outline-offset: 3px; } .ds-count { font-size: 0.9375rem; color: #4a5b70; font-variant-numeric: tabular-nums; }"
+    },
+    {
+      "name": "Page head",
+      "kind": "custom",
+      "description": "Title and one serif paragraph that open every inner page, followed by the section rule.",
+      "html": "<div class=\"ds-head\"><h1>Topics</h1><p>Every post belongs to one or more of these 6 topics.</p><div class=\"ds-front\"></div></div>",
+      "css": ".ds-head { background: #f5f7f8; padding-block: 2.5rem 0; } .ds-head h1 { margin: 0; font-family: 'Archivo Variable', Archivo, 'Segoe UI', system-ui, sans-serif; font-size: clamp(2.25rem, 5vw, 3.5rem); font-weight: 600; line-height: 1.1; letter-spacing: -0.025em; color: #0c1a2b; max-width: 20ch; } .ds-head p { font-family: 'Source Serif 4 Variable', 'Source Serif 4', Georgia, serif; font-size: 1.1875rem; line-height: 1.55; color: #24364b; max-width: 42rem; margin: 1rem 0 2rem; } .ds-front { height: 2px; background: #0c1a2b; }"
+    },
+    {
+      "name": "Quote box",
+      "kind": "card",
+      "refersTo": "quote-box",
+      "description": "Quotes and code inside posts: white, square, 1px light border.",
+      "html": "<blockquote class=\"ds-quote\"><p>Ice on a wing changes how the aircraft flies within minutes.</p></blockquote>",
+      "css": ".ds-quote { margin: 0; max-width: 42rem; border: 1px solid #c9d3de; background: #ffffff; padding: 1.1rem 1.4rem; color: #0c1a2b; font-family: 'Source Serif 4 Variable', 'Source Serif 4', Georgia, serif; font-size: 1.125rem; line-height: 1.65; } .ds-quote p { margin: 0; }"
+    },
+    {
+      "name": "Footer",
+      "kind": "custom",
+      "refersTo": "footer",
+      "description": "Navy footer with one line about Richard and three outside links.",
+      "html": "<div class=\"ds-foot\"><p>Richard Hann, Senior Researcher at NTNU and Director of the UAV Icing Lab, Trondheim.</p><ul><li><a href=\"#\">CV and publications</a></li><li><a href=\"#\">UAV Icing Lab</a></li><li><a href=\"#\">Instagram</a></li></ul></div>",
+      "css": ".ds-foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem 3rem; padding: 2rem 2rem 2.5rem; background: #070e1a; color: #c9d3de; font-family: 'Archivo Variable', Archivo, 'Segoe UI', system-ui, sans-serif; font-size: 0.9375rem; line-height: 1.5; } .ds-foot p { margin: 0; } .ds-foot ul { display: flex; flex-wrap: wrap; gap: 0.5rem 1.75rem; margin: 0; padding: 0; list-style: none; font-weight: 500; } .ds-foot a { color: #ffffff; text-decoration-thickness: 1px; text-underline-offset: 0.18em; } .ds-foot a:hover { text-decoration-thickness: 2px; } .ds-foot a:focus-visible { outline: 2px solid #ffffff; outline-offset: 3px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Opening Spread",
+    "overview": "The front page opens like the first spread of a magazine. One of Richard's own photographs fills the first screen. His name and the menu sit on it at the top. A large statement sits at the bottom left. A dark panel at the right lists the five latest posts. The blog is in view before the visitor scrolls.\n\nEvery other page is quiet. A plain navy bar at the top, cool paper below, a navy footer. Text does the work there. The colours come from the photograph: night blue for the dark parts, a cool near-white for the paper, and one yellow taken from the headlamp.\n\nThe site refuses the pale academic blog with a portrait and a grid of post cards. It also refuses anything corporate, salesy or flashy.",
+    "keyCharacteristics": [
+      "One full-frame photograph, on the front page only.",
+      "Flat surfaces. No shadows, no rounded corners, no decorative line art.",
+      "Thin rules separate things. Boxes are rare.",
+      "Sans-serif for the frame and titles, serif for reading text.",
+      "Yellow appears once per view, on the newest post."
+    ],
+    "rules": [
+      {
+        "name": "The Headlamp Rule",
+        "body": "Yellow marks the newest post and nothing else. No yellow buttons, links or highlights.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Blue Rule",
+        "body": "On paper, anything clickable that is coloured is Link Blue. On navy, links are white.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two Voices Rule",
+        "body": "Archivo names and labels things. Source Serif 4 is for reading. Do not set long text in Archivo or headings in the serif.",
+        "section": "typography"
+      },
+      {
+        "name": "The Aligned Figures Rule",
+        "body": "Dates, years and counts use tabular figures so they line up in columns.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Rule",
+        "body": "No shadows and no blur. If something needs to stand out, use a rule, a navy surface or weight.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep the full-frame photograph to the front page. Inner pages get the plain navy bar.",
+      "Do use Richard's own photographs only.",
+      "Do keep yellow for the newest post (`lamp`).",
+      "Do use Archivo for titles and labels and Source Serif 4 for reading text.",
+      "Do keep reading text within 42rem.",
+      "Do separate things with rules: 2px Ink to open a section, 1px grey between rows.",
+      "Do keep corners square and surfaces flat.",
+      "Do start every inner page with the same title and one-paragraph head."
+    ],
+    "donts": [
+      "Don't add shadows, rounded corners, blur or decorative line art.",
+      "Don't show posts as a grid of cards.",
+      "Don't add a second accent colour, or use yellow for buttons or links.",
+      "Don't put a photograph behind text on inner pages.",
+      "Don't add animation or effects. The site should not look corporate, salesy or flashy.",
+      "Don't use stock or generated images."
+    ]
+  },
+  "designMdFingerprint": {
+    "algorithm": "sha256",
+    "normalization": "lf-v1",
+    "digest": "411696a91d56f68992f8323c4c1e87d8d619b9aa6336be930169a7340e278abb"
+  }
+}

@@ -1,0 +1,281 @@
+---
+import '../styles/global.css';
+import { Image } from 'astro:assets';
+
+interface Props {
+  title?: string;
+  description?: string;
+  /** Which navigation entry is the current one. */
+  current?: 'posts' | 'topics' | 'about' | 'photography' | 'media';
+  image?: string;
+  /** A photograph that fills the header. Only the front page uses it. */
+  hero?: ImageMetadata;
+  heroAlt?: string;
+}
+
+const site = 'Richard Hann';
+const {
+  title,
+  description = 'Richard Hann writes about icing on unmanned aircraft and drone science in the Arctic.',
+  current,
+  image,
+  hero,
+  heroAlt = '',
+} = Astro.props;
+const fullTitle = title ? `${title} · ${site}` : `${site} · UAV icing, the Arctic, photography`;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+const shareImage = image ?? hero?.src;
+
+const nav = [
+  { id: 'posts', label: 'Blog', href: '/' },
+  { id: 'about', label: 'About', href: '/about/' },
+  { id: 'photography', label: 'Photography', href: '/photography/' },
+  { id: 'media', label: 'Media', href: '/media/' },
+];
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta name="theme-color" content="#070e1a" />
+    <meta property="og:title" content={title ?? site} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={canonical} />
+    {shareImage && <meta property="og:image" content={new URL(shareImage, Astro.site)} />}
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class:list={['band', { 'has-hero': hero }]}>
+      {
+        hero && (
+          <Image
+            class="backdrop"
+            src={hero}
+            alt={heroAlt}
+            widths={[800, hero.width]}
+            sizes="(max-width: 60rem) 270vw, 150vw"
+            loading="eager"
+            fetchpriority="high"
+          />
+        )
+      }
+      <div class="wrap bar">
+        <a class="name" href="/">Richard Hann</a>
+        <nav aria-label="Main">
+          <ul class="nav">
+            {
+              nav.map((item) => (
+                <li>
+                  <a href={item.href} aria-current={current === item.id ? 'page' : undefined}>
+                    {item.label}
+                  </a>
+                </li>
+              ))
+            }
+            <li class="gap">
+              <a href="https://cv.richardhann.com/" rel="noopener">
+                CV
+                <svg width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <path d="M2 8l6-6M3.5 2H8v4.5"></path>
+                </svg>
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+      <slot name="band" />
+    </header>
+
+    <main id="main">
+      <slot />
+    </main>
+
+    <footer>
+      <div class="wrap foot">
+        <p>Richard Hann, Senior Researcher at NTNU and Director of the UAV Icing Lab, Trondheim.</p>
+        <ul class="links">
+          <li><a href="https://cv.richardhann.com/" rel="noopener">CV</a></li>
+          <li><a href="https://uavicinglab.com/" rel="noopener">UAV Icing Lab</a></li>
+          <li><a href="https://www.instagram.com/ricsi_hann/" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+    </footer>
+  </body>
+</html>
+
+<style>
+  .band {
+    position: relative;
+    isolation: isolate;
+    background: var(--night-900);
+    color: var(--white);
+  }
+
+  /* Front page: the photograph fills the first screen. */
+  .has-hero {
+    display: flex;
+    flex-direction: column;
+    min-height: min(100svh, 64rem);
+  }
+
+  .band :global(.backdrop) {
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 27% 50%;
+  }
+
+  .has-hero {
+    overflow: clip;
+  }
+
+  /* On wide screens the front page uses the full frame, not the page column. */
+  @media (min-width: 60.01rem) {
+    .has-hero :global(.wrap) {
+      max-width: none;
+    }
+  }
+
+  /* Darkens the top and bottom of the photograph so white text stays readable. */
+  .has-hero::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(
+      180deg,
+      rgb(5 10 20 / 0.66) 0,
+      rgb(5 10 20 / 0.12) 22%,
+      rgb(5 10 20 / 0.12) 42%,
+      rgb(5 10 20 / 0.88) 100%
+    );
+  }
+
+  .bar {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.5rem 2rem;
+    padding-block: 1.25rem;
+  }
+
+  .name {
+    margin-right: auto;
+    color: var(--white);
+    font-size: 1.25rem;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    text-decoration: none;
+  }
+
+  .nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.25rem 2rem;
+    margin: 0;
+    font-size: 0.9375rem;
+    font-weight: 500;
+  }
+
+  .nav a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    color: var(--white);
+    text-decoration: none;
+    padding-block: 0.45rem;
+    border-bottom: 2px solid transparent;
+  }
+
+  .nav a:hover {
+    border-bottom-color: rgb(255 255 255 / 0.55);
+  }
+
+  .nav a[aria-current='page'] {
+    border-bottom-color: var(--white);
+  }
+
+  .nav .gap {
+    margin-left: 1rem;
+  }
+
+  footer {
+    margin-top: clamp(4rem, 9vw, 7rem);
+    background: var(--night-900);
+    color: var(--night-200);
+  }
+
+  .foot {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 1rem 3rem;
+    padding-block: 2rem 2.5rem;
+    font-size: 0.9375rem;
+  }
+
+  .links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.75rem;
+    margin: 0;
+    font-weight: 500;
+  }
+
+  .links a,
+  .links a:hover {
+    color: var(--white);
+  }
+
+  footer :focus-visible {
+    outline-color: var(--white);
+  }
+
+  /* Narrow screens: the photograph sits at the top and fades into the dark band below it. */
+  @media (max-width: 60rem) {
+    .band :global(.backdrop),
+    .has-hero::after {
+      height: 46svh;
+      bottom: auto;
+    }
+
+    .band :global(.backdrop) {
+      object-position: 44% 100%;
+    }
+
+    .has-hero::after {
+      background: linear-gradient(
+        180deg,
+        rgb(5 10 20 / 0.7) 0,
+        rgb(5 10 20 / 0.1) 38%,
+        rgb(7 14 26 / 0.2) 70%,
+        var(--night-900) 100%
+      );
+    }
+  }
+
+  @media (max-width: 44rem) {
+    .nav {
+      gap: 0 1.25rem;
+    }
+
+    .nav a {
+      padding-block: 0.7rem;
+    }
+
+    .nav .gap {
+      margin-left: 0;
+    }
+  }
+</style>

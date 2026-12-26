@@ -1,0 +1,73 @@
+---
+import Base from '../../layouts/Base.astro';
+import PostList from '../../components/PostList.astro';
+import { allPosts, topicCounts, topicSlug, topicUrl } from '../../lib/posts';
+
+export async function getStaticPaths() {
+  const posts = await allPosts();
+  const topics = topicCounts(posts);
+  return topics.map(({ topic }) => ({
+    params: { topic: topicSlug(topic) },
+    props: { topic, posts: posts.filter((p) => p.data.topics.includes(topic)), topics, newestId: posts[0].id },
+  }));
+}
+
+const { topic, posts, topics, newestId } = Astro.props;
+---
+
+<Base title={topic} description={`${posts.length} posts on ${topic} by Richard Hann.`} current="posts">
+  <div class="wrap page-head">
+    <h1>{topic}</h1>
+    <p>{posts.length} {posts.length === 1 ? 'post' : 'posts'}, newest first.</p>
+    <ul class="others" aria-label="Topics">
+      {
+        topics.map((t) => (
+          <li>
+            <a href={topicUrl(t.topic)} aria-current={t.topic === topic ? 'page' : undefined}>
+              {t.topic} <span class="figures">{t.count}</span>
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+
+  <section class="wrap">
+    <div class="front" role="presentation"></div>
+    <h2 class="visually-hidden">Posts on {topic}</h2>
+    <PostList posts={posts} newestId={newestId} />
+  </section>
+</Base>
+
+<style>
+  .others {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.75rem;
+    margin: 1.75rem 0 0;
+    font-size: 0.9375rem;
+    font-weight: 500;
+  }
+
+  .others a {
+    display: inline-block;
+    color: var(--ink);
+    text-decoration: none;
+    padding-bottom: 0.2rem;
+    border-bottom: 2px solid transparent;
+  }
+
+  .others a:hover {
+    border-bottom-color: var(--night-300);
+  }
+
+  .others a[aria-current='page'] {
+    color: var(--night-700);
+    border-bottom-color: var(--night-700);
+  }
+
+  .others span {
+    color: var(--muted);
+    font-weight: 400;
+  }
+</style>

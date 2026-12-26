@@ -1,0 +1,74 @@
+---
+import Base from '../layouts/Base.astro';
+---
+
+<Base title="Search" description="Search all posts on richardhann.com." current="search">
+  <div class="wrap page-head">
+    <h1>Search</h1>
+    <p>Search the text of every post.</p>
+  </div>
+
+  <div class="wrap">
+    <div id="search" class="results"></div>
+    <noscript><p>Search needs JavaScript. All posts are also listed on the <a href="/">front page</a>.</p></noscript>
+  </div>
+
+  <link href="/pagefind/pagefind-ui.css" rel="stylesheet" />
+  <script is:inline src="/pagefind/pagefind-ui.js"></script>
+  <script is:inline>
+    window.addEventListener('DOMContentLoaded', () => {
+      const box = document.getElementById('search');
+      if (typeof PagefindUI === 'undefined') {
+        box.textContent = 'Search is built together with the site. Run "npm run build" and "npm run preview" to try it.';
+        return;
+      }
+      const ui = new PagefindUI({
+        element: '#search',
+        showImages: false,
+        showSubResults: false,
+        resetStyles: false,
+        translations: { placeholder: 'Search posts' },
+      });
+      const q = new URLSearchParams(location.search).get('q');
+      if (q) ui.triggerSearch(q);
+      const input = box.querySelector('input');
+      if (input) input.focus();
+    });
+  </script>
+</Base>
+
+<style is:global>
+  .results {
+    max-width: 48rem;
+    --pagefind-ui-scale: 1;
+    --pagefind-ui-primary: #173a6b;
+    --pagefind-ui-text: #0c1a2b;
+    --pagefind-ui-background: #ffffff;
+    --pagefind-ui-border: #173a6b;
+    --pagefind-ui-tag: #e3e9f2;
+    --pagefind-ui-border-width: 1px;
+    --pagefind-ui-border-radius: 0;
+    --pagefind-ui-image-border-radius: 0;
+    --pagefind-ui-font: 'Archivo Variable', Archivo, 'Segoe UI', system-ui, sans-serif;
+  }
+
+  .results .pagefind-ui__result-title {
+    font-size: 1.1875rem;
+    letter-spacing: -0.01em;
+  }
+
+  .results .pagefind-ui__result-link {
+    color: #0c1a2b;
+  }
+
+  .results .pagefind-ui__result-excerpt {
+    font-family: 'Source Serif 4 Variable', Georgia, serif;
+    color: #24364b;
+  }
+
+  .results mark {
+    background: #e3e9f2;
+    color: #0b2350;
+    font-weight: 600;
+  }
+</style>

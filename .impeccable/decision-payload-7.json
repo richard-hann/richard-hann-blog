@@ -1,0 +1,57 @@
+{
+  "title": "How should the latest post be shown?",
+  "question": "Three ways to highlight the latest post with its picture, next to the front page as it is now. Pick one or describe a change.",
+  "options": [
+    {
+      "id": "panel",
+      "kind": "pick",
+      "kicker": "IMPECCABLE’S PICK",
+      "label": "Picture in the panel",
+      "thesis": "The panel stays; the latest post gets its picture and a larger title at the top of it.",
+      "palette": ["#070E1A", "#FFFFFF", "#FFD166"],
+      "materials": ["post picture at the top of the panel", "larger first title", "four earlier posts below"],
+      "viewport": "Same front page; the panel opens with the post picture and the latest title, followed by the four earlier posts.",
+      "risk": "The panel becomes taller, so on small laptops the last post may move below the first screen.",
+      "html": ".impeccable/mocks/decision/r7-panel.html",
+      "comp": ".impeccable/mocks/decision/r7-panel.webp"
+    },
+    {
+      "id": "card",
+      "kind": "grounded",
+      "label": "Latest post card",
+      "thesis": "Only the latest post is on the photograph, as a light card with picture, title and summary.",
+      "palette": ["#F5F7F8", "#0C1A2B", "#FFD166", "#173A6B"],
+      "materials": ["light card on the photograph", "post picture", "summary and read link"],
+      "viewport": "A light card at the right with the post picture, title, two lines of summary and a read link. Earlier posts start below the first screen.",
+      "risk": "Strongest highlight, but only one post is visible on the first screen.",
+      "html": ".impeccable/mocks/decision/r7-card.html",
+      "comp": ".impeccable/mocks/decision/r7-card.webp"
+    },
+    {
+      "id": "band",
+      "kind": "grounded",
+      "label": "Wide band",
+      "thesis": "The posts move to a wide band along the bottom: picture, latest title, and three earlier posts.",
+      "palette": ["#070E1A", "#FFFFFF", "#FFD166"],
+      "materials": ["wide dark band at the bottom", "post picture at its left", "short list at its right"],
+      "viewport": "Statement higher on the photograph; a full-width band at the bottom with the post picture, the latest title and three earlier posts.",
+      "risk": "The band covers the lower part of the photograph, including part of your figure.",
+      "html": ".impeccable/mocks/decision/r7-band.html",
+      "comp": ".impeccable/mocks/decision/r7-band.webp"
+    },
+    {
+      "id": "base",
+      "kind": "grounded",
+      "label": "As it is now",
+      "thesis": "The baseline: five post titles in the panel, no picture.",
+      "palette": ["#070E1A", "#FFFFFF", "#FFD166"],
+      "materials": ["panel with five titles"],
+      "viewport": "The current front page, with the new shorter menu.",
+      "risk": "The latest post does not stand out much.",
+      "html": ".impeccable/mocks/decision/r7-base.html",
+      "comp": ".impeccable/mocks/decision/r7-base.webp"
+    }
+  ],
+  "buildPath": {"value": "code", "toggle": false},
+  "steer": true
+}

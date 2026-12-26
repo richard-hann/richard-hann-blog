@@ -1,0 +1,56 @@
+[
+    {
+        "id":  37,
+        "count":  16,
+        "name":  "Academia",
+        "slug":  "academia"
+    },
+    {
+        "id":  29,
+        "count":  4,
+        "name":  "Atmospheric Pollution",
+        "slug":  "atmospheric-pollution"
+    },
+    {
+        "id":  23,
+        "count":  21,
+        "name":  "Icing",
+        "slug":  "icing"
+    },
+    {
+        "id":  36,
+        "count":  3,
+        "name":  "Meteorology",
+        "slug":  "meteorology"
+    },
+    {
+        "id":  1,
+        "count":  0,
+        "name":  "No category",
+        "slug":  "ukategorisert"
+    },
+    {
+        "id":  34,
+        "count":  4,
+        "name":  "Photography",
+        "slug":  "photography"
+    },
+    {
+        "id":  13,
+        "count":  27,
+        "name":  "Svalbard",
+        "slug":  "svalbard"
+    },
+    {
+        "id":  14,
+        "count":  34,
+        "name":  "UAVs",
+        "slug":  "uavs"
+    },
+    {
+        "id":  24,
+        "count":  3,
+        "name":  "Wind tunnel",
+        "slug":  "wind-tunnel"
+    }
+]
